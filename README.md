@@ -1,82 +1,90 @@
 <div align="center">
 
-# Hey, I'm Santiago
+# Santiago Garrote
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=560&lines=I+solve+problems+%E2%80%94+code+is+just+the+tool;Rust+%2B+Nix%2C+mostly;Reproducible+over+quick" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=20&duration=3000&pause=1000&color=D08A2C&center=true&vCenter=true&width=560&lines=I+solve+problems+%E2%80%94+code+is+just+the+tool.;Rust+%2B+Nix%2C+mostly.;Reproducible+over+quick." alt="I solve problems — code is just the tool. Rust + Nix, mostly. Reproducible over quick." />
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-each_project_as_a_live_diagram-D08A2C?style=for-the-badge&labelColor=0E0F10)](https://garrote.com.ar)
 
 </div>
 
-I solve problems — the tool I reach for just happens to be code, most of the time.
-I care more about the "why" behind a system than the stack it's built on: right now
-that's meant Rust + Nix for reproducible tooling, and whatever fits when the problem
-is someone else's domain, not mine.
+**Open to:** full-time Backend / Software Engineering — Remote or Buenos Aires, Argentina
 
-**Open to:** full-time Backend / Software Engineering roles — Remote or Buenos Aires, Argentina
+The [portfolio](https://garrote.com.ar) shows what each project
+solves as a live animated diagram. This page is the short version.
 
-## What I've built
+## Projects
 
-### Pax
+### [TraTrac](https://github.com/CentroEstudiosTransporteUCA/TraTrac) · [FloCo](https://github.com/CentroEstudiosTransporteUCA/FloCo) · [URBAn](https://github.com/CentroEstudiosTransporteUCA/URBAn)
 
-![Rust](https://img.shields.io/badge/-Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Nix](https://img.shields.io/badge/-Nix-5277C3?style=flat-square&logo=nixos&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-1A1B1C?style=flat-square&logo=python&logoColor=D08A2C)
+![Tauri](https://img.shields.io/badge/-Tauri-1A1B1C?style=flat-square&logo=tauri&logoColor=D08A2C)
 
-- Academic paper management is a mess: search, metadata, PDFs, references,
-  reproducibility, all disconnected
-- Split the problem cleanly instead of writing one more script — PAX handles
-  papers, Nix handles artifacts (fetching, hashing, caching, reproducibility)
-- Split into two components:
-  - **[pax-core](https://github.com/Santiago-Garrote/pax)** — the library; the
-    `pax` CLI is just one thin client on top of it
-  - **[lazy-pax](https://github.com/Santiago-Garrote/lazy-pax)** — interactive
-    TUI front-end to pax-core, in progress
+Civil engineers lost hours extracting data from footage by hand, then fed it to
+simulation models that are nearly impossible to calibrate to local drivers. Bad
+calibration meant bad decisions. Road-safety pre-analysis now runs on real vehicle
+trajectories, from drone video to SSAM-compatible analysis. Built with UCA,
+presented at a Civil Engineering congress.
 
-### CETUCA
+### [pax](https://github.com/Santiago-Garrote/pax)
 
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Nix](https://img.shields.io/badge/-Nix-5277C3?style=flat-square&logo=nixos&logoColor=white)
+![Rust](https://img.shields.io/badge/-Rust-1A1B1C?style=flat-square&logo=rust&logoColor=D08A2C)
+![Nix](https://img.shields.io/badge/-Nix-1A1B1C?style=flat-square&logo=nixos&logoColor=D08A2C)
 
-- Civil engineers doing road-safety pre-analysis were losing hours manually
-  extracting data from footage, then feeding it into microsimulation models
-  that were nearly impossible to calibrate for local driver behavior — bad
-  calibration meant bad decisions downstream
-- Proposed and built a pipeline that analyzes real-world vehicle trajectories
-  directly instead of simulated ones, removing the calibration error and
-  automating most of the manual pre-processing
-- Split into three components:
-  - **[TraTrac](https://github.com/CentroEstudiosTransporteUCA/TraTrac)** — trajectory tracking
-  - **[FloCo](https://github.com/CentroEstudiosTransporteUCA/FloCo)** — flow counting
-  - **[URBAn](https://github.com/CentroEstudiosTransporteUCA/URBAn)** — the GUI tying them together
-- Done with UCA (Argentina), presented at a Civil Engineering congress
+Managing academic papers is a mess: search, metadata, PDFs and references live in
+different places, and nothing about it is reproducible. pax-core handles papers, Nix
+handles artifacts (fetch, hash, cache). A library with a thin CLI, plus
+[lazy-pax](https://github.com/Santiago-Garrote/lazy-pax), an interactive TUI on top.
 
-### uroboros
+### [job-finder](https://github.com/Santiago-Garrote/job-finder)
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/-TypeScript-1A1B1C?style=flat-square&logo=typescript&logoColor=D08A2C)
+![Postgres](https://img.shields.io/badge/-Postgres-1A1B1C?style=flat-square&logo=postgresql&logoColor=D08A2C)
+![Playwright](https://img.shields.io/badge/-Playwright-1A1B1C?style=flat-square&logo=playwright&logoColor=D08A2C)
 
-- Full-stack storefront for a stationery business
-- Backend, frontend, and shared types built to actually ship and be used, not
-  just a portfolio piece
-- **[uroboros-frontend](https://github.com/UroborosDesigns/uroboros-frontend)**
+Applying for jobs means rewriting your CV for every offer and tracking it by hand,
+with the temptation to embellish. This tailors it without inventing anything,
+auto-applies and tracks every reply.
+
+### [design-thesis-skills](https://github.com/Santiago-Garrote/design-thesis-skills)
+
+![Python](https://img.shields.io/badge/-Python-1A1B1C?style=flat-square&logo=python&logoColor=D08A2C)
+
+A thesis written with AI is hard to defend if you cannot show what the AI did and
+what you decided. Here the AI does the work, you approve at gates, and a hook logs
+every action.
 
 ### [.dotfiles](https://github.com/Santiago-Garrote/.dotfiles)
 
-![Nix](https://img.shields.io/badge/-Nix-5277C3?style=flat-square&logo=nixos&logoColor=white)
-![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+![Nix](https://img.shields.io/badge/-Nix-1A1B1C?style=flat-square&logo=nixos&logoColor=D08A2C)
 
-- How I work, not just what I've built — my whole system (NixOS + home-manager)
-  declared and reproducible from one flake instead of manual, drifting config
-- Custom theming/palette system so the desktop's look is generated config, not
-  one-off tweaks — same instinct as pax: understand the system, make it
-  reproducible
+Linux setups drift: manual tweaks nobody remembers and a machine you cannot rebuild.
+Mine, laptop and home server, is declared as flakes, theme included, so the whole
+system is reproducible.
+
+### [A-Level Trainer](https://github.com/Santiago-Garrote/A_LEVEL-Trainer)
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-1A1B1C?style=flat-square&logo=javascript&logoColor=D08A2C)
+![Python](https://img.shields.io/badge/-Python-1A1B1C?style=flat-square&logo=python&logoColor=D08A2C)
+
+Past papers are giant PDFs: finding questions, marking them and remembering what you
+got wrong is all manual. An offline PWA that cuts papers into questions, marks them
+and brings the wrong ones back sooner.
+
+Also built, in private repositories: **LabAI** (LLM and agent evaluation harness),
+**AUREA** (browser extension unifying a student's SIU Guaraní and Moodle) and
+**indec-api** (server-rendered browser for INDEC statistics, Rust + axum + htmx).
+They are in the [portfolio](https://garrote.com.ar).
 
 ## Tools I reach for
 
 <div align="center">
 
-[![Rust](https://img.shields.io/badge/-Rust-000000?logo=rust&logoColor=white)](https://www.rust-lang.org/)
-[![Nix](https://img.shields.io/badge/-Nix-5277C3?logo=nixos&logoColor=white)](https://nixos.org/)
-[![Python](https://img.shields.io/badge/-Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Bash](https://img.shields.io/badge/-Bash-4EAA25?logo=gnubash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![Rust](https://img.shields.io/badge/-Rust-1A1B1C?logo=rust&logoColor=D08A2C)](https://www.rust-lang.org/)
+[![Nix](https://img.shields.io/badge/-Nix-1A1B1C?logo=nixos&logoColor=D08A2C)](https://nixos.org/)
+[![Python](https://img.shields.io/badge/-Python-1A1B1C?logo=python&logoColor=D08A2C)](https://www.python.org/)
+[![TypeScript](https://img.shields.io/badge/-TypeScript-1A1B1C?logo=typescript&logoColor=D08A2C)](https://www.typescriptlang.org/)
+[![Bash](https://img.shields.io/badge/-Bash-1A1B1C?logo=gnubash&logoColor=D08A2C)](https://www.gnu.org/software/bash/)
 
 </div>
 
@@ -84,6 +92,6 @@ is someone else's domain, not mine.
 
 <div align="center">
 
-[LinkedIn](https://www.linkedin.com/in/santiago-garrote-benes/) · [Email](mailto:santiagogarrote2005@gmail.com)
+[Portfolio](https://garrote.com.ar) · [LinkedIn](https://www.linkedin.com/in/santiago-garrote-benes/) · [Email](mailto:santiagogarrote2005@gmail.com)
 
 </div>
